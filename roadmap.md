@@ -1,0 +1,1 @@
+- [x] Logo CUCEI en el pie de página

@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Single-page site: sections in src/components/site/*, composed in src/routes/index.tsx with hash anchors. Why: the brief asks for one scrolling editorial page.
+- Inquiry form validates only and never claims delivery; it hands off to phone. Why: the business gave no email or receiving service.
+- Never invent prices, artists, dates, inventory, hours or emails; use "Consultar disponibilidad". Why: client requirement.
