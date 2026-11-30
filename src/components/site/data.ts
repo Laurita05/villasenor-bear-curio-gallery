@@ -6,15 +6,10 @@ import esculturas from "@/assets/esculturas.jpg";
 import decorativos from "@/assets/decorativos.jpg";
 import paisaje from "@/assets/pintura-paisaje.jpg";
 import espejo from "@/assets/espejo.jpg";
-import retratoHombreAsset from "@/assets/retrato-hombre.jpg.asset.json";
-import interiorGaleriaAsset from "@/assets/interior-galeria.jpg.asset.json";
-import objetosDecorativosAsset from "@/assets/objetos-decorativos.jpg.asset.json";
-import retratosYEsculturasAsset from "@/assets/retratos-y-esculturas.jpg.asset.json";
-
-const retratoHombre = retratoHombreAsset.url;
-const interiorGaleria = interiorGaleriaAsset.url;
-const objetosDecorativos = objetosDecorativosAsset.url;
-const retratosYEsculturas = retratosYEsculturasAsset.url;
+import retratoHombre from "@/assets/retrato-hombre.jpg";
+import interiorGaleria from "@/assets/interior-galeria.jpg";
+import objetosDecorativos from "@/assets/objetos-decorativos.jpg";
+import retratosYEsculturas from "@/assets/retratos-y-esculturas.jpg";
 
 export const business = {
   name: "Villaseñor & Bear",
