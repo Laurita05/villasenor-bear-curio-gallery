@@ -6,6 +6,15 @@ import esculturas from "@/assets/esculturas.jpg";
 import decorativos from "@/assets/decorativos.jpg";
 import paisaje from "@/assets/pintura-paisaje.jpg";
 import espejo from "@/assets/espejo.jpg";
+import retratoMujerAsset from "@/assets/retrato-mujer.jpg.asset.json";
+import retratoHombreAsset from "@/assets/retrato-hombre.jpg.asset.json";
+import interiorGaleriaAsset from "@/assets/interior-galeria.jpg.asset.json";
+import objetosDecorativosAsset from "@/assets/objetos-decorativos.jpg.asset.json";
+
+const retratoMujer = retratoMujerAsset.url;
+const retratoHombre = retratoHombreAsset.url;
+const interiorGaleria = interiorGaleriaAsset.url;
+const objetosDecorativos = objetosDecorativosAsset.url;
 
 export const business = {
   name: "Villaseñor & Bear",
@@ -22,7 +31,7 @@ const mapQuery = encodeURIComponent(
 export const mapEmbedUrl = `https://www.google.com/maps?q=${mapQuery}&output=embed`;
 export const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${mapQuery}`;
 
-export const images = { hero, interior, pinturas, mobiliario, esculturas, decorativos, paisaje, espejo };
+export const images = { hero, interior, pinturas, mobiliario, esculturas, decorativos, paisaje, espejo, retratoMujer, retratoHombre, interiorGaleria, objetosDecorativos };
 
 export type CategoryId = "pinturas" | "mobiliario" | "esculturas" | "decorativos";
 
@@ -30,7 +39,7 @@ export const categories: { id: CategoryId; name: string; description: string; im
   { id: "pinturas", name: "Pinturas y arte", description: "Óleos, cuadros y obra enmarcada que dialogan con distintas épocas y estilos.", image: pinturas },
   { id: "mobiliario", name: "Mobiliario antiguo", description: "Piezas de madera labrada, cómodas, sillones y consolas con carácter propio.", image: mobiliario },
   { id: "esculturas", name: "Esculturas y figuras", description: "Bustos, figuras y volúmenes que aportan presencia a cualquier espacio.", image: esculturas },
-  { id: "decorativos", name: "Objetos decorativos", description: "Espejos, candelabros, porcelana y ornamentos para completar una atmósfera.", image: decorativos },
+  { id: "decorativos", name: "Objetos decorativos", description: "Espejos, candelabros, porcelana y ornamentos para completar una atmósfera.", image: objetosDecorativos },
 ];
 
 export const categoryName = (id: CategoryId) => categories.find((c) => c.id === id)?.name ?? "";
@@ -44,8 +53,8 @@ export const pieces: Piece[] = [
   { id: "p4", name: "Cómoda de madera con herrajes", category: "mobiliario", image: interior },
   { id: "p5", name: "Busto clásico en bronce", category: "esculturas", image: esculturas },
   { id: "p6", name: "Figura escultórica decorativa", category: "esculturas", image: hero },
-  { id: "p7", name: "Espejo y consola de estilo ornamental", category: "decorativos", image: espejo },
-  { id: "p8", name: "Candelabros y jarrón de porcelana", category: "decorativos", image: decorativos },
+  { id: "p7", name: "Espejo y consola de estilo ornamental", category: "decorativos", image: objetosDecorativos },
+  { id: "p8", name: "Candelabros y jarrón de porcelana", category: "decorativos", image: interiorGaleria },
 ];
 
 export const galleryImages = [
@@ -57,4 +66,6 @@ export const galleryImages = [
   { src: mobiliario, alt: "Sillón y cómoda de madera tallada", w: 1024, h: 1280 },
   { src: decorativos, alt: "Candelabros, jarrón y espejo", w: 1024, h: 1280 },
   { src: paisaje, alt: "Paisaje al óleo sobre cómoda", w: 1024, h: 1280 },
+  { src: retratoMujer, alt: "Retrato al óleo de una mujer en marco dorado", w: 201, h: 251 },
+  { src: retratoHombre, alt: "Retrato circular de un hombre con casaca militar", w: 1530, h: 1912 },
 ];
