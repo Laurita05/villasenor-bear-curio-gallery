@@ -1,5 +1,5 @@
 import { business } from "./data";
-import cucei from "@/assets/escudo-cucei.svg.asset.json";
+import cucei from "@/assets/escudo-cucei.svg";
 
 export function Footer() {
   return (
@@ -12,7 +12,7 @@ export function Footer() {
           <a href={business.phoneHref} className="mt-2 inline-block text-sm text-gold-light">Tel. {business.phone}</a>
         </div>
         <div className="border-t border-gold/40 pt-8 text-sm md:border-l md:border-t-0 md:pl-10 md:pt-0">
-          <div className="flex items-center gap-4"><img src={cucei.url} alt="Escudo de CUCEI, Universidad de Guadalajara" width={64} height={64} loading="lazy" className="size-16 shrink-0 rounded-sm bg-ivory object-contain p-1.5" /><p className="eyebrow text-gold-light">Proyecto académico</p></div>
+          <div className="flex items-center gap-4"><img src={cucei} alt="Escudo de CUCEI, Universidad de Guadalajara" width={64} height={64} loading="lazy" className="size-16 shrink-0 rounded-sm bg-ivory object-contain p-1.5" /><p className="eyebrow text-gold-light">Proyecto académico</p></div>
           <dl className="mt-4 grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-1.5 opacity-90">
             <dt className="opacity-70">Alumna</dt><dd>Laura Alejandra Santana Martínez</dd>
             <dt className="opacity-70">Materia</dt><dd>Desarrollo de aplicaciones web con IA</dd>
