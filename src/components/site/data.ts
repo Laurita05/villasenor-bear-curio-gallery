@@ -6,15 +6,15 @@ import esculturas from "@/assets/esculturas.jpg";
 import decorativos from "@/assets/decorativos.jpg";
 import paisaje from "@/assets/pintura-paisaje.jpg";
 import espejo from "@/assets/espejo.jpg";
-import retratoMujerAsset from "@/assets/retrato-mujer.jpg.asset.json";
 import retratoHombreAsset from "@/assets/retrato-hombre.jpg.asset.json";
 import interiorGaleriaAsset from "@/assets/interior-galeria.jpg.asset.json";
 import objetosDecorativosAsset from "@/assets/objetos-decorativos.jpg.asset.json";
+import retratosYEsculturasAsset from "@/assets/retratos-y-esculturas.jpg.asset.json";
 
-const retratoMujer = retratoMujerAsset.url;
 const retratoHombre = retratoHombreAsset.url;
 const interiorGaleria = interiorGaleriaAsset.url;
 const objetosDecorativos = objetosDecorativosAsset.url;
+const retratosYEsculturas = retratosYEsculturasAsset.url;
 
 export const business = {
   name: "Villaseñor & Bear",
@@ -31,7 +31,7 @@ const mapQuery = encodeURIComponent(
 export const mapEmbedUrl = `https://www.google.com/maps?q=${mapQuery}&output=embed`;
 export const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${mapQuery}`;
 
-export const images = { hero, interior, pinturas, mobiliario, esculturas, decorativos, paisaje, espejo, retratoMujer, retratoHombre, interiorGaleria, objetosDecorativos };
+export const images = { hero, interior, pinturas, mobiliario, esculturas, decorativos, paisaje, espejo, retratoHombre, interiorGaleria, objetosDecorativos, retratosYEsculturas };
 
 export type CategoryId = "pinturas" | "mobiliario" | "esculturas" | "decorativos";
 
@@ -66,6 +66,6 @@ export const galleryImages = [
   { src: mobiliario, alt: "Sillón y cómoda de madera tallada", w: 1024, h: 1280 },
   { src: decorativos, alt: "Candelabros, jarrón y espejo", w: 1024, h: 1280 },
   { src: paisaje, alt: "Paisaje al óleo sobre cómoda", w: 1024, h: 1280 },
-  { src: retratoMujer, alt: "Retrato al óleo de una mujer en marco dorado", w: 201, h: 251 },
+  { src: retratosYEsculturas, alt: "Retratos decimonónicos en marco dorado y esculturas sobre aparador", w: 1536, h: 2048 },
   { src: retratoHombre, alt: "Retrato circular de un hombre con casaca militar", w: 1530, h: 1912 },
 ];
